@@ -1,0 +1,13 @@
+<style>
+    .place {
+        background-color: rgb(237, 143, 233);
+    }
+    img {
+        border-radius: 10px;
+        margin: 10px;
+    }
+    p {
+        margin: 100px;
+        font: 18px/36px "標楷體";
+    }
+</style>
